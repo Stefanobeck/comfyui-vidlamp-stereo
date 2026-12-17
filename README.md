@@ -38,5 +38,4 @@ runs on your PC, and your files stay there.
 Vidlamp uses these nodes in its stereoscopic 3D and 360 tools. We publish the nodes on their own so that anyone can use them in their workflows.
 
 [Download Vidlamp](https://github.com/Stefanobeck/vidlamp/releases) ·
-[Tutorials on YouTube](https://www.youtube.com/@tutorial3d) ·
-[Support the project on Patreon](https://www.patreon.com/c/stefanobeck)
+[Tutorials on YouTube](https://www.youtube.com/@tutorial3d)
